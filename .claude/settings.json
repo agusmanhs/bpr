@@ -1,0 +1,47 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /Users/agusmanhs/Development/bpr-dan/ 2>/dev/null || echo \"EMPTY_OR_NOT_EXISTS\" && ls /Users/agusmanhs/Development/ 2>/dev/null | head -20)",
+      "Read(//Users/agusmanhs/Development/**)",
+      "Bash(composer create-project *)",
+      "Bash(rsync -av /Users/agusmanhs/Development/bpr-dan-temp/ /Users/agusmanhs/Development/bpr-dan/ --exclude='.claude')",
+      "Bash(mysql -u root -pk0s0ngji -e \"CREATE DATABASE IF NOT EXISTS bpr_dan CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; SHOW DATABASES;\")",
+      "Bash(which mysql *)",
+      "Read(//usr/local/**)",
+      "Bash(/usr/local/mysql-8.0.25-macos11-x86_64/bin/mysql -u root -pk0s0ngji -e \"CREATE DATABASE IF NOT EXISTS bpr_dan CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; SHOW DATABASES;\")",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(php artisan *)",
+      "Bash(curl -s http://127.0.0.1:8000/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8000/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8000/admin/login)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8000/berita)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8000/admin/dashboard)",
+      "Bash(curl -s -c /tmp/bpr_cookies.txt -b /tmp/bpr_cookies.txt http://127.0.0.1:8000/admin/login)",
+      "Bash(curl -s -c /tmp/bpr_cookies.txt -b /tmp/bpr_cookies.txt -X POST http://127.0.0.1:8000/admin/login -d '_token=Gf15P5Ay1GbJUkEW3B2SSbjvvgYtmYCCi581L52z&email=admin@bprdan.co.id&password=Admin@123' -w '\\\\nHTTP_STATUS:%{http_code}' -L)",
+      "Bash(awk -F: '{print $1}')",
+      "Bash(curl -s -c /tmp/bpr_cookies.txt http://127.0.0.1:8000/admin/login)",
+      "Bash(curl -s -c /tmp/bpr_cookies.txt -b /tmp/bpr_cookies.txt http://127.0.0.1:8000/admin/dashboard -w \"\\\\nHTTP:%{http_code}\")",
+      "Bash(/usr/bin/curl -s -c /tmp/bpr_cookies.txt -b /tmp/bpr_cookies.txt http://127.0.0.1:8000/admin/banners -o /dev/null -w \"banners: %{http_code}\\\\n\")",
+      "Bash(/usr/bin/curl -s -c /tmp/bpr_cookies.txt -b /tmp/bpr_cookies.txt http://127.0.0.1:8000/admin/products -o /dev/null -w \"products: %{http_code}\\\\n\")",
+      "Bash(/usr/bin/curl -s -c /tmp/bpr_cookies.txt -b /tmp/bpr_cookies.txt http://127.0.0.1:8000/admin/rates -o /dev/null -w \"rates: %{http_code}\\\\n\")",
+      "Bash(/usr/bin/curl -s -c /tmp/bpr_cookies.txt -b /tmp/bpr_cookies.txt http://127.0.0.1:8000/admin/news -o /dev/null -w \"news: %{http_code}\\\\n\")",
+      "Bash(/usr/bin/curl -s -c /tmp/bpr_cookies.txt -b /tmp/bpr_cookies.txt http://127.0.0.1:8000/admin/testimonials -o /dev/null -w \"testimonials: %{http_code}\\\\n\")",
+      "Bash(/usr/bin/curl -s http://127.0.0.1:8000/ -o /dev/null -w \"homepage: %{http_code}\\\\n\")",
+      "Bash(/usr/bin/curl -s http://127.0.0.1:8000/berita -o /dev/null -w \"berita: %{http_code}\\\\n\")",
+      "Bash(/usr/bin/curl -s \"http://127.0.0.1:8000/berita/bpr-dan-raih-penghargaan-bank-perkreditan-rakyat-terbaik-2024\" -o /dev/null -w \"berita-detail: %{http_code}\\\\n\")",
+      "Bash(sed 's/name=\"_token\" value=\"//;s/\"//')",
+      "Read(//tmp/**)",
+      "Bash(/usr/bin/curl -s -c /tmp/bpr_cookies2.txt -b /tmp/bpr_cookies2.txt -X POST http://127.0.0.1:8000/admin/login -H 'Content-Type: application/x-www-form-urlencoded' --data-urlencode _token=__TRACKED_VAR__ --data-urlencode email=admin@bprdan.co.id --data-urlencode password=Admin@123 -o /dev/null -w 'login: %{http_code}\\\\n')",
+      "Bash(/usr/bin/curl -s -c /tmp/bpr_cookies2.txt -b /tmp/bpr_cookies2.txt http://127.0.0.1:8000/admin/settings -o /dev/null -w \"admin/settings: %{http_code}\\\\n\")",
+      "Bash(/usr/local/mysql-8.0.25-macos11-x86_64/bin/mysql -u root -pk0s0ngji bpr_dan -e \"SELECT key_name AS \\\\`key\\\\`, value FROM settings WHERE key_name IN \\('phone','email','address','whatsapp','maps_url','years_serving','stat_nasabah','stat_dana','stat_kepuasan','about_poin1_judul','about_poin2_judul'\\) ORDER BY key_name;\")",
+      "Bash(/usr/local/mysql-8.0.25-macos11-x86_64/bin/mysql -u root -pk0s0ngji bpr_dan -e \"SELECT \\\\`key\\\\`, value FROM settings WHERE \\\\`key\\\\` IN \\('phone','email','address','whatsapp','maps_url','years_serving','stat_nasabah','stat_dana','stat_kepuasan','about_poin1_judul','about_poin2_judul'\\) ORDER BY \\\\`key\\\\`;\")",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "/Users/agusmanhs/Development/bpr-dan-temp"
+    ]
+  }
+}
